@@ -224,3 +224,5 @@ Violets are blue.\n\
 I'm schizophrenic,\n\
 And so am I."
 ```
+
+<sub>Source: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference</sub>
