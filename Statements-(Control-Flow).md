@@ -106,11 +106,112 @@ document.write("Is there anything else you'd like?<br>");
 ## Loop Statements
 
 ### For Statement
+
+**Example**
+The following function contains a for statement that counts the number of selected options in a scrolling list (a Select object that allows multiple selections). The for statement declares the variable i and initializes it to zero. It checks that i is less than the number of options in the Select object, performs the succeeding if statement, and increments i by one after each pass through the loop.
+
+```js
+<script>
+
+function howMany(selectObject) {
+    var numberSelected = 0;
+    for (var i = 0; i < selectObject.options.length; i++) {
+        if (selectObject.options[i].selected)
+        numberSelected++;
+    }
+    return numberSelected;
+}
+
+</script>
+
+<form name="selectForm">
+<p>
+<strong>Choose some music types, then click the button below:</strong>
+<br/>
+<select name="musicTypes" multiple="multiple">
+<option selected="selected">R&B</option>
+<option>Jazz</option>
+<option>Blues</option>
+<option>New Age</option>
+<option>Classical</option>
+<option>Opera</option>
+</select>
+</p>
+<p>
+<input type="button" value="How many are selected?"
+onclick="alert ('Number of options selected: ' + howMany(document.selectForm.musicTypes))"/>
+</p>
+</form>
+```
+
 ### do...while Statement
+
+**Example**
+In the following example, the do loop iterates at least once and reiterates until i is no longer less than 5.
+
+```
+do {
+    i += 1;
+    document.write(i);
+} while (i < 5);
+```
+
 ### while Statement
+
+**Example 1**
+The following while loop iterates as long as n is less than three:
+
+```js
+n = 0;
+x = 0;
+while (n < 3) {
+    n++;
+    x += n;
+}
+```
+With each iteration, the loop increments n and adds that value to x. Therefore, x and n take on the following values:
+
+- After the first pass: n = 1 and x = 1
+- After the second pass: n = 2 and x = 3
+- After the third pass: n = 3 and x = 6
+- After completing the third pass, the condition n < 3 is no longer true, so the loop terminates.
+
+**Example 2**
+Avoid infinite loops. Make sure the condition in a loop eventually becomes false; otherwise, the loop will never terminate. The statements in the following while loop execute forever because the condition never becomes false:
+
+```js
+while (true) {
+    alert("Hello, world");
+}
+```
+
 ### break Statement
+
+**Example**:
+The following example iterates through the elements in an array until it finds the index of an element whose value is theValue:
+
+```js
+for (i = 0; i < a.length; i++) {
+    if (a[i] == theValue)
+        break;
+}
+```
+
 ### continue Statement
 
+**Example**
+The following example shows a while loop with a continue statement that executes when the value of i is three. Thus, n takes on the values one, three, seven, and twelve.
+
+```js
+i = 0;
+n = 0;
+while (i < 5) {
+    i++;
+    if (i == 3)
+        continue;
+    n += i;
+}
+```
 ## Object Manipulation Statements
 
 ### for...in Statement
