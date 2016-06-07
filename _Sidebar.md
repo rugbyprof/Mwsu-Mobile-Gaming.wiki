@@ -9,3 +9,4 @@
 * [[Literals]]
 * [[Operators]]
 * [[Statements (Control Flow)]]
+* [[Functions]]
