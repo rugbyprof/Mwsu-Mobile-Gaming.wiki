@@ -7,3 +7,4 @@
 * [[Variables]]
 * [[Constants]]
 * [[Literals]]
+* [[Operators]]
