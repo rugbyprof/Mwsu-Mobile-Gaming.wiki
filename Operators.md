@@ -72,13 +72,13 @@ JavaScript provides the following special operators:
 
 - Conditional operator
 - Comma operator
-- delete
-- in
-- instanceof
-- new
-- this
-- typeof
-- void
+- `delete`
+- `in`
+- `instanceof`
+- `new`
+- `this`
+- `typeof`
+- `void`
 
 ### Operator precedence
 The precedence of operators determines the order they are applied when evaluating an expression. You can override operator precedence by using parentheses.
