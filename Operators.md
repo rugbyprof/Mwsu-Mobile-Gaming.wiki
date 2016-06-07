@@ -78,7 +78,101 @@ JavaScript provides the following special operators:
 - `new`
 - `this`
 - `typeof`
-- `void`
+
+### Conditional Operator
+The conditional operator is the only JavaScript operator that takes three operands. The operator can have one of two values based on a condition. The syntax is:
+
+```js
+condition ? val1 : val2
+```
+
+If `condition` is true, the operator has the value of `val1`. Otherwise it has the value of `val2`. You can use the conditional operator anywhere you would use a standard operator.
+
+For example,
+
+```js
+var status = (age >= 18) ? "adult" : "minor";
+```
+
+This statement assigns the value "adult" to the variable `status` if `age` is eighteen or more. Otherwise, it assigns the value "minor" to `status`.
+
+### Comma operator
+The comma operator (,) simply evaluates both of its operands and returns the value of the second operand. This operator is primarily used inside a for loop, to allow multiple variables to be updated each time through the loop.
+
+For example, if a is a 2-dimensional array with 10 elements on a side, the following code uses the comma operator to increment two variables at once. The code prints the values of the diagonal elements in the array:
+
+```js
+for (var i = 0, j = 9; i <= 9; i++, j--){
+    document.writeln("a[" + i + "][" + j + "]= " + a[i][j]);
+}
+```
+
+### Delete
+
+The delete operator deletes an object, an object's property, or an element at a specified index in an array. The syntax is:
+
+```js
+delete objectName;
+delete objectName.property;
+delete objectName[index];
+delete property; // legal only within a with statement
+```
+
+### In
+
+The in operator returns true if the specified property is in the specified object. The syntax is:
+```js
+propNameOrNumber in objectName
+```
+
+### instanceof
+
+The `instanceof` operator returns true if the specified object is of the specified object type. The syntax is:
+
+```js
+objectName instanceof objectType
+```
+
+where `objectName` is the name of the object to compare to `objectType`, and `objectType` is an object type, such as `Date` or `Array`.
+
+Use `instanceof` when you need to confirm the type of an object at runtime. For example, when catching exceptions, you can branch to different exception-handling code depending on the type of exception thrown.
+
+For example, the following code uses `instanceof` to determine whether `theDay` is a `Date` object. Because `theDay` is a `Date` object, the statements in the if statement execute.
+
+```js
+var theDay = new Date(1995, 12, 17);
+if (theDay instanceof Date) {
+    // statements to execute
+}
+```
+
+### new
+
+You can use the `new` operator to create an instance of a user-defined object type or of one of the predefined object types `Array`, `Boolean`, `Date`, `Function`, `Image`, `Number`, `Object`, `Option`, `RegExp`, or `String`. On the server, you can also use it with `DbPool`, `Lock`, `File`, or `SendMail`. Use `new` as follows:
+
+```js
+var objectName = new objectType([param1, param2, ..., paramN]);
+```
+
+### this
+Use the `this` keyword to refer to the current object. In general, `this` refers to the calling object in a method. Use this as follows:
+
+```js
+this["propertyName"]
+//or
+this.propertyName
+```
+
+### typeof
+The typeof operator is used in either of the following ways:
+
+```js
+typeof operand
+//or
+typeof (operand)
+```
+
+The `typeof` operator returns a string indicating the type of the unevaluated `operand`. operand is the string, variable, keyword, or object for which the type is to be returned. The parentheses are optional.
 
 ### Operator precedence
 The precedence of operators determines the order they are applied when evaluating an expression. You can override operator precedence by using parentheses.
