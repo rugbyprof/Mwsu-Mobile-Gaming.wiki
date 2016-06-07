@@ -10,3 +10,4 @@
 * [[Operators]]
 * [[Statements (Control Flow)]]
 * [[Functions]]
+* [[Objects]]
