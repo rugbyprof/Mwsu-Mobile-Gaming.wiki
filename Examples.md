@@ -1,3 +1,5 @@
+## Keyboard Input
+
 - The following creates a callback function that listens for any key to be pressed and logs it to the console.
 - The if statement "warps" the sprite to a random location
 
